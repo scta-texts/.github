@@ -6,8 +6,8 @@ Total Repositories: 288
 Passing Repositories: 108
 Failing Repositories: 43
 Repositories Without Workflows: 137
-Repositories With Recent Activity: 83
-Total Open Issues: 92
+Repositories With Recent Activity: 82
+Total Open Issues: 93
 Total Open Pull Requests: 58
 
 ### Repositories With Open Pull Requests
@@ -32,8 +32,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
+  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/issues): 3 open issues
-  - [.github](https://github.com/scta-texts/.github/issues): 18 open issues
   - [ho8ccf](https://github.com/scta-texts/ho8ccf/issues): 1 open issues
   - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
@@ -64,8 +64,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-11-28T09:52:02Z
   - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-11-27T10:35:40Z
   - [ddsliv](https://github.com/scta-texts/ddsliv): Last activity on 2026-11-26T16:03:12Z
   - [dds99a](https://github.com/scta-texts/dds99a): Last activity on 2026-11-21T23:14:21Z
   - [dds8ng](https://github.com/scta-texts/dds8ng): Last activity on 2026-11-21T23:13:37Z
@@ -146,7 +146,6 @@ Total Open Pull Requests: 58
   - [alalal](https://github.com/scta-texts/alalal): Last activity on 2026-11-08T12:15:08Z
   - [glossaordinariamarginalia](https://github.com/scta-texts/glossaordinariamarginalia): Last activity on 2026-11-07T21:14:24Z
   - [ogytbr](https://github.com/scta-texts/ogytbr): Last activity on 2026-11-06T16:08:44Z
-  - [x53goz](https://github.com/scta-texts/x53goz): Last activity on 2026-10-28T15:06:22Z
 
 ### Failing Repositories
 
