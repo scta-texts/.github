@@ -7,7 +7,7 @@ Passing Repositories: 108
 Failing Repositories: 43
 Repositories Without Workflows: 137
 Repositories With Recent Activity: 82
-Total Open Issues: 93
+Total Open Issues: 95
 Total Open Pull Requests: 58
 
 ### Repositories With Open Pull Requests
@@ -51,7 +51,8 @@ Total Open Pull Requests: 58
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [jsjasx](https://github.com/scta-texts/jsjasx/issues): 1 open issues
   - [bible](https://github.com/scta-texts/bible/issues): 5 open issues
-  - [manipulusflorum](https://github.com/scta-texts/manipulusflorum/issues): 2 open issues
+  - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/issues): 1 open issues
+  - [manipulusflorum](https://github.com/scta-texts/manipulusflorum/issues): 3 open issues
   - [bcg6es](https://github.com/scta-texts/bcg6es/issues): 6 open issues
   - [hispanussyncategoreumata](https://github.com/scta-texts/hispanussyncategoreumata/issues): 1 open issues
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica/issues): 1 open issues
@@ -64,7 +65,7 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-11-28T09:52:02Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-11-29T09:55:56Z
   - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
   - [ddsliv](https://github.com/scta-texts/ddsliv): Last activity on 2026-11-26T16:03:12Z
   - [dds99a](https://github.com/scta-texts/dds99a): Last activity on 2026-11-21T23:14:21Z
