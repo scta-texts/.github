@@ -6,8 +6,8 @@ Total Repositories: 288
 Passing Repositories: 105
 Failing Repositories: 46
 Repositories Without Workflows: 137
-Repositories With Recent Activity: 86
-Total Open Issues: 95
+Repositories With Recent Activity: 89
+Total Open Issues: 94
 Total Open Pull Requests: 58
 
 ### Repositories With Open Pull Requests
@@ -32,6 +32,7 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
+  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [lombardsententia](https://github.com/scta-texts/lombardsententia/issues): 8 open issues
   - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
@@ -43,7 +44,6 @@ Total Open Pull Requests: 58
   - [Z4Yt34](https://github.com/scta-texts/Z4Yt34/issues): 3 open issues
   - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
   - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
-  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/issues): 3 open issues
   - [szstco](https://github.com/scta-texts/szstco/issues): 1 open issues
   - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
@@ -55,7 +55,6 @@ Total Open Pull Requests: 58
   - [manipulusflorum](https://github.com/scta-texts/manipulusflorum/issues): 3 open issues
   - [bcg6es](https://github.com/scta-texts/bcg6es/issues): 6 open issues
   - [hispanussyncategoreumata](https://github.com/scta-texts/hispanussyncategoreumata/issues): 1 open issues
-  - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica/issues): 1 open issues
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/issues): 3 open issues
   - [dor5dc](https://github.com/scta-texts/dor5dc/issues): 1 open issues
   - [hispanussummulaelogicales](https://github.com/scta-texts/hispanussummulaelogicales/issues): 1 open issues
@@ -65,6 +64,11 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [lca8s8](https://github.com/scta-texts/lca8s8): Last activity on 2026-12-02T15:17:56Z
+  - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica): Last activity on 2026-12-02T12:36:37Z
+  - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica): Last activity on 2026-12-02T12:34:08Z
+  - [hicjds](https://github.com/scta-texts/hicjds): Last activity on 2026-12-02T12:05:53Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-01T18:43:16Z
   - [wo8uy7](https://github.com/scta-texts/wo8uy7): Last activity on 2026-11-30T23:43:31Z
   - [szthvi](https://github.com/scta-texts/szthvi): Last activity on 2026-11-30T23:43:27Z
   - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-11-30T23:43:25Z
@@ -106,10 +110,8 @@ Total Open Pull Requests: 58
   - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-11-30T23:39:26Z
   - [GHYaf3](https://github.com/scta-texts/GHYaf3): Last activity on 2026-11-30T17:02:19Z
   - [szduep](https://github.com/scta-texts/szduep): Last activity on 2026-11-30T16:42:20Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-11-30T11:10:16Z
   - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
   - [dds99a](https://github.com/scta-texts/dds99a): Last activity on 2026-11-21T23:14:21Z
-  - [hicjds](https://github.com/scta-texts/hicjds): Last activity on 2026-11-21T12:41:52Z
   - [bptdom](https://github.com/scta-texts/bptdom): Last activity on 2026-11-19T11:20:10Z
   - [v78d89](https://github.com/scta-texts/v78d89): Last activity on 2026-11-19T10:29:35Z
   - [mm30o9](https://github.com/scta-texts/mm30o9): Last activity on 2026-11-14T19:54:12Z
@@ -154,9 +156,9 @@ Total Open Pull Requests: 58
 
 ### Failing Repositories
 
+  - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
   - [FrMS88](https://github.com/scta-texts/FrMS88/actions/workflows/validation.yml)
-  - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
   - [cax7ya](https://github.com/scta-texts/cax7ya/actions/workflows/validation.yml)
   - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/actions/workflows/validation.yml)
   - [plaoulreportatioA](https://github.com/scta-texts/plaoulreportatioA/actions/workflows/validation.yml)
@@ -203,6 +205,8 @@ Total Open Pull Requests: 58
 
 ### Repositories Without Workflows
 
+  - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica)
+  - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica)
   - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary)
   - [Cnyt3a](https://github.com/scta-texts/Cnyt3a)
   - [JRPxXx](https://github.com/scta-texts/JRPxXx)
@@ -219,9 +223,7 @@ Total Open Pull Requests: 58
   - [rothwellcommentary](https://github.com/scta-texts/rothwellcommentary)
   - [wodehamordinatio](https://github.com/scta-texts/wodehamordinatio)
   - [wodehamabbreviatio](https://github.com/scta-texts/wodehamabbreviatio)
-  - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica)
   - [da-31](https://github.com/scta-texts/da-31)
-  - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica)
   - [a7y6tt](https://github.com/scta-texts/a7y6tt)
   - [Bhy7bd](https://github.com/scta-texts/Bhy7bd)
   - [aQaa4a](https://github.com/scta-texts/aQaa4a)
