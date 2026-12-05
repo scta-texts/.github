@@ -6,12 +6,13 @@ Total Repositories: 288
 Passing Repositories: 105
 Failing Repositories: 46
 Repositories Without Workflows: 137
-Repositories With Recent Activity: 91
+Repositories With Recent Activity: 92
 Total Open Issues: 94
 Total Open Pull Requests: 58
 
 ### Repositories With Open Pull Requests
 
+  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary/pulls): 1 open pull requests
   - [graciliscommentary](https://github.com/scta-texts/graciliscommentary/pulls): 1 open pull requests
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/pulls): 6 open pull requests
   - [v78d89](https://github.com/scta-texts/v78d89/pulls): 1 open pull requests
@@ -22,7 +23,6 @@ Total Open Pull Requests: 58
   - [yth33t](https://github.com/scta-texts/yth33t/pulls): 2 open pull requests
   - [cy8th8](https://github.com/scta-texts/cy8th8/pulls): 31 open pull requests
   - [dc7aa7](https://github.com/scta-texts/dc7aa7/pulls): 2 open pull requests
-  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary/pulls): 1 open pull requests
   - [azsw2e](https://github.com/scta-texts/azsw2e/pulls): 1 open pull requests
   - [p3adpp](https://github.com/scta-texts/p3adpp/pulls): 1 open pull requests
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/pulls): 2 open pull requests
@@ -64,13 +64,14 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-04T02:56:41Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
   - [szthvi](https://github.com/scta-texts/szthvi): Last activity on 2026-12-03T12:15:58Z
   - [wWpoi1](https://github.com/scta-texts/wWpoi1): Last activity on 2026-12-03T11:37:18Z
   - [ja4mor](https://github.com/scta-texts/ja4mor): Last activity on 2026-12-03T00:37:44Z
   - [TAcCaj](https://github.com/scta-texts/TAcCaj): Last activity on 2026-12-03T00:37:42Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-02T23:57:47Z
   - [lca8s8](https://github.com/scta-texts/lca8s8): Last activity on 2026-12-02T15:17:56Z
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica): Last activity on 2026-12-02T12:36:37Z
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica): Last activity on 2026-12-02T12:34:08Z
@@ -207,6 +208,7 @@ Total Open Pull Requests: 58
 
 ### Repositories Without Workflows
 
+  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary)
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica)
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica)
   - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary)
@@ -214,7 +216,6 @@ Total Open Pull Requests: 58
   - [JRPxXx](https://github.com/scta-texts/JRPxXx)
   - [dionysiusangelica](https://github.com/scta-texts/dionysiusangelica)
   - [manipulusflorum](https://github.com/scta-texts/manipulusflorum)
-  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary)
   - [beq3sc](https://github.com/scta-texts/beq3sc)
   - [hy7y6y](https://github.com/scta-texts/hy7y6y)
   - [bcg6es](https://github.com/scta-texts/bcg6es)
