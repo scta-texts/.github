@@ -64,8 +64,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-05T10:16:57Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-04T02:56:41Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
   - [szthvi](https://github.com/scta-texts/szthvi): Last activity on 2026-12-03T12:15:58Z
