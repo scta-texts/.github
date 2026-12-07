@@ -2,11 +2,11 @@
 
 ## Summary Report
 
-Total Repositories: 288
+Total Repositories: 286
 Passing Repositories: 105
 Failing Repositories: 46
-Repositories Without Workflows: 137
-Repositories With Recent Activity: 92
+Repositories Without Workflows: 135
+Repositories With Recent Activity: 91
 Total Open Issues: 94
 Total Open Pull Requests: 58
 
@@ -32,6 +32,7 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
+  - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [lombardsententia](https://github.com/scta-texts/lombardsententia/issues): 8 open issues
@@ -39,7 +40,6 @@ Total Open Pull Requests: 58
   - [holcotcommentary](https://github.com/scta-texts/holcotcommentary/issues): 7 open issues
   - [ho8ccf](https://github.com/scta-texts/ho8ccf/issues): 1 open issues
   - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary/issues): 1 open issues
-  - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [aquinasscriptum](https://github.com/scta-texts/aquinasscriptum/issues): 6 open issues
   - [Z4Yt34](https://github.com/scta-texts/Z4Yt34/issues): 3 open issues
   - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
@@ -64,7 +64,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-05T10:16:57Z
+  - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-07T00:22:35Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-06T09:57:50Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
@@ -103,7 +104,6 @@ Total Open Pull Requests: 58
   - [capsco](https://github.com/scta-texts/capsco): Last activity on 2026-11-30T23:42:29Z
   - [bt67yj](https://github.com/scta-texts/bt67yj): Last activity on 2026-11-30T23:42:27Z
   - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary): Last activity on 2026-11-30T23:42:25Z
-  - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-11-30T23:42:23Z
   - [at8va9](https://github.com/scta-texts/at8va9): Last activity on 2026-11-30T23:42:21Z
   - [aquinasscriptum](https://github.com/scta-texts/aquinasscriptum): Last activity on 2026-11-30T23:42:17Z
   - [alalal](https://github.com/scta-texts/alalal): Last activity on 2026-11-30T23:42:14Z
@@ -155,7 +155,6 @@ Total Open Pull Requests: 58
   - [augustineconfessiones](https://github.com/scta-texts/augustineconfessiones): Last activity on 2026-11-08T12:15:16Z
   - [Almn78](https://github.com/scta-texts/Almn78): Last activity on 2026-11-08T12:15:10Z
   - [glossaordinariamarginalia](https://github.com/scta-texts/glossaordinariamarginalia): Last activity on 2026-11-07T21:14:24Z
-  - [ogytbr](https://github.com/scta-texts/ogytbr): Last activity on 2026-11-06T16:08:44Z
 
 ### Failing Repositories
 
@@ -339,8 +338,6 @@ Total Open Pull Requests: 58
   - [almainsuperholcot](https://github.com/scta-texts/almainsuperholcot)
   - [hugolinocommentary](https://github.com/scta-texts/hugolinocommentary)
   - [perusiacommentary](https://github.com/scta-texts/perusiacommentary)
-  - [capreolusdefensiones](https://github.com/scta-texts/capreolusdefensiones)
-  - [boninimetaph](https://github.com/scta-texts/boninimetaph)
   - [b1-d3-qun](https://github.com/scta-texts/b1-d3-qun)
   - [lectio34](https://github.com/scta-texts/lectio34)
   - [lectio1](https://github.com/scta-texts/lectio1)
