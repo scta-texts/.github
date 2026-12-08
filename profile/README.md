@@ -6,7 +6,7 @@ Total Repositories: 286
 Passing Repositories: 105
 Failing Repositories: 46
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 91
+Repositories With Recent Activity: 60
 Total Open Issues: 94
 Total Open Pull Requests: 58
 
@@ -32,8 +32,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
-  - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
+  - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [lombardsententia](https://github.com/scta-texts/lombardsententia/issues): 8 open issues
   - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
@@ -64,8 +64,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-07T11:03:26Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-07T00:22:35Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-06T09:57:50Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
@@ -124,37 +124,6 @@ Total Open Pull Requests: 58
   - [pondsc](https://github.com/scta-texts/pondsc): Last activity on 2026-11-14T18:34:31Z
   - [wN2gEA](https://github.com/scta-texts/wN2gEA): Last activity on 2026-11-11T14:56:54Z
   - [ctd99a](https://github.com/scta-texts/ctd99a): Last activity on 2026-11-11T14:55:10Z
-  - [FrMQ88](https://github.com/scta-texts/FrMQ88): Last activity on 2026-11-08T12:28:01Z
-  - [oooo3o](https://github.com/scta-texts/oooo3o): Last activity on 2026-11-08T12:27:16Z
-  - [gratiandecretum](https://github.com/scta-texts/gratiandecretum): Last activity on 2026-11-08T12:27:15Z
-  - [zef3dd](https://github.com/scta-texts/zef3dd): Last activity on 2026-11-08T12:16:57Z
-  - [yyy8Uu](https://github.com/scta-texts/yyy8Uu): Last activity on 2026-11-08T12:16:54Z
-  - [WuV37d](https://github.com/scta-texts/WuV37d): Last activity on 2026-11-08T12:16:50Z
-  - [vn58an](https://github.com/scta-texts/vn58an): Last activity on 2026-11-08T12:16:45Z
-  - [UD1xh4](https://github.com/scta-texts/UD1xh4): Last activity on 2026-11-08T12:16:43Z
-  - [TAca84](https://github.com/scta-texts/TAca84): Last activity on 2026-11-08T12:16:39Z
-  - [szstco](https://github.com/scta-texts/szstco): Last activity on 2026-11-08T12:16:36Z
-  - [szovsr](https://github.com/scta-texts/szovsr): Last activity on 2026-11-08T12:16:34Z
-  - [szdleg](https://github.com/scta-texts/szdleg): Last activity on 2026-11-08T12:16:31Z
-  - [szdada](https://github.com/scta-texts/szdada): Last activity on 2026-11-08T12:16:29Z
-  - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-11-08T12:16:27Z
-  - [rbdcir](https://github.com/scta-texts/rbdcir): Last activity on 2026-11-08T12:16:25Z
-  - [qweqwe](https://github.com/scta-texts/qweqwe): Last activity on 2026-11-08T12:16:24Z
-  - [nqqq3t](https://github.com/scta-texts/nqqq3t): Last activity on 2026-11-08T12:16:15Z
-  - [n3av8a](https://github.com/scta-texts/n3av8a): Last activity on 2026-11-08T12:16:13Z
-  - [liberextra](https://github.com/scta-texts/liberextra): Last activity on 2026-11-08T12:16:10Z
-  - [khj78y](https://github.com/scta-texts/khj78y): Last activity on 2026-11-08T12:16:06Z
-  - [jMqv4a](https://github.com/scta-texts/jMqv4a): Last activity on 2026-11-08T12:16:02Z
-  - [JM7jmZ](https://github.com/scta-texts/JM7jmZ): Last activity on 2026-11-08T12:16:01Z
-  - [hsvhsv](https://github.com/scta-texts/hsvhsv): Last activity on 2026-11-08T12:15:49Z
-  - [holcotwisdom](https://github.com/scta-texts/holcotwisdom): Last activity on 2026-11-08T12:15:48Z
-  - [erf8hf](https://github.com/scta-texts/erf8hf): Last activity on 2026-11-08T12:15:33Z
-  - [ccc7yd](https://github.com/scta-texts/ccc7yd): Last activity on 2026-11-08T12:15:25Z
-  - [augustinedetrinitate](https://github.com/scta-texts/augustinedetrinitate): Last activity on 2026-11-08T12:15:19Z
-  - [augustinedecivitatedei](https://github.com/scta-texts/augustinedecivitatedei): Last activity on 2026-11-08T12:15:17Z
-  - [augustineconfessiones](https://github.com/scta-texts/augustineconfessiones): Last activity on 2026-11-08T12:15:16Z
-  - [Almn78](https://github.com/scta-texts/Almn78): Last activity on 2026-11-08T12:15:10Z
-  - [glossaordinariamarginalia](https://github.com/scta-texts/glossaordinariamarginalia): Last activity on 2026-11-07T21:14:24Z
 
 ### Failing Repositories
 
