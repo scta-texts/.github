@@ -3,10 +3,10 @@
 ## Summary Report
 
 Total Repositories: 286
-Passing Repositories: 105
-Failing Repositories: 46
+Passing Repositories: 106
+Failing Repositories: 45
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 60
+Repositories With Recent Activity: 62
 Total Open Issues: 94
 Total Open Pull Requests: 58
 
@@ -32,6 +32,7 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
+  - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
   - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
@@ -46,7 +47,6 @@ Total Open Pull Requests: 58
   - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/issues): 3 open issues
   - [szstco](https://github.com/scta-texts/szstco/issues): 1 open issues
-  - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
   - [glossaordinariamarginalia](https://github.com/scta-texts/glossaordinariamarginalia/issues): 2 open issues
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [jsjasx](https://github.com/scta-texts/jsjasx/issues): 1 open issues
@@ -64,7 +64,9 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-08T12:54:15Z
+  - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-10T13:23:55Z
+  - [tgy5tz](https://github.com/scta-texts/tgy5tz): Last activity on 2026-12-10T01:05:53Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-09T14:21:37Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-07T00:22:35Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
@@ -130,7 +132,6 @@ Total Open Pull Requests: 58
   - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
   - [FrMS88](https://github.com/scta-texts/FrMS88/actions/workflows/validation.yml)
-  - [cax7ya](https://github.com/scta-texts/cax7ya/actions/workflows/validation.yml)
   - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/actions/workflows/validation.yml)
   - [plaoulreportatioA](https://github.com/scta-texts/plaoulreportatioA/actions/workflows/validation.yml)
   - [hxpdpd](https://github.com/scta-texts/hxpdpd/actions/workflows/validation.yml)
