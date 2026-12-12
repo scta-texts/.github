@@ -32,13 +32,13 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
+  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/issues): 3 open issues
   - [dor5dc](https://github.com/scta-texts/dor5dc/issues): 2 open issues
   - [bcg6es](https://github.com/scta-texts/bcg6es/issues): 6 open issues
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/issues): 1 open issues
   - [UD1xh4](https://github.com/scta-texts/UD1xh4/issues): 1 open issues
-  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
   - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
@@ -67,6 +67,7 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-11T17:43:45Z
   - [cy8th8](https://github.com/scta-texts/cy8th8): Last activity on 2026-12-11T12:36:05Z
   - [p9i7y5](https://github.com/scta-texts/p9i7y5): Last activity on 2026-12-11T02:06:10Z
   - [dor5dc](https://github.com/scta-texts/dor5dc): Last activity on 2026-12-11T02:02:30Z
@@ -79,7 +80,6 @@ Total Open Pull Requests: 58
   - [anselmmonologion](https://github.com/scta-texts/anselmmonologion): Last activity on 2026-12-10T23:30:37Z
   - [UD1xh4](https://github.com/scta-texts/UD1xh4): Last activity on 2026-12-10T23:30:15Z
   - [ddsdij](https://github.com/scta-texts/ddsdij): Last activity on 2026-12-10T17:17:51Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-10T16:25:48Z
   - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-10T13:23:55Z
   - [tgy5tz](https://github.com/scta-texts/tgy5tz): Last activity on 2026-12-10T01:05:53Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-07T00:22:35Z
@@ -141,8 +141,8 @@ Total Open Pull Requests: 58
 
 ### Failing Repositories
 
-  - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
   - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
+  - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
   - [FrMS88](https://github.com/scta-texts/FrMS88/actions/workflows/validation.yml)
   - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/actions/workflows/validation.yml)
   - [plaoulreportatioA](https://github.com/scta-texts/plaoulreportatioA/actions/workflows/validation.yml)
