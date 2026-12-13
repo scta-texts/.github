@@ -67,7 +67,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-11T17:43:45Z
+  - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-12-12T19:21:30Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-12T16:35:10Z
   - [cy8th8](https://github.com/scta-texts/cy8th8): Last activity on 2026-12-11T12:36:05Z
   - [p9i7y5](https://github.com/scta-texts/p9i7y5): Last activity on 2026-12-11T02:06:10Z
   - [dor5dc](https://github.com/scta-texts/dor5dc): Last activity on 2026-12-11T02:02:30Z
@@ -129,7 +130,6 @@ Total Open Pull Requests: 58
   - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-11-30T23:42:04Z
   - [FrMS88](https://github.com/scta-texts/FrMS88): Last activity on 2026-11-30T23:42:01Z
   - [D78nca](https://github.com/scta-texts/D78nca): Last activity on 2026-11-30T23:41:59Z
-  - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-11-30T23:39:26Z
   - [GHYaf3](https://github.com/scta-texts/GHYaf3): Last activity on 2026-11-30T17:02:19Z
   - [szduep](https://github.com/scta-texts/szduep): Last activity on 2026-11-30T16:42:20Z
   - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
