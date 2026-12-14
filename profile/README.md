@@ -3,8 +3,8 @@
 ## Summary Report
 
 Total Repositories: 287
-Passing Repositories: 107
-Failing Repositories: 45
+Passing Repositories: 106
+Failing Repositories: 46
 Repositories Without Workflows: 135
 Repositories With Recent Activity: 71
 Total Open Issues: 98
@@ -67,8 +67,8 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-13T15:35:33Z
   - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-12-12T19:21:30Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-12T16:35:10Z
   - [cy8th8](https://github.com/scta-texts/cy8th8): Last activity on 2026-12-11T12:36:05Z
   - [p9i7y5](https://github.com/scta-texts/p9i7y5): Last activity on 2026-12-11T02:06:10Z
   - [dor5dc](https://github.com/scta-texts/dor5dc): Last activity on 2026-12-11T02:02:30Z
@@ -144,6 +144,7 @@ Total Open Pull Requests: 58
   - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
   - [FrMS88](https://github.com/scta-texts/FrMS88/actions/workflows/validation.yml)
+  - [a9cj9a](https://github.com/scta-texts/a9cj9a/actions/workflows/validation.yml)
   - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/actions/workflows/validation.yml)
   - [plaoulreportatioA](https://github.com/scta-texts/plaoulreportatioA/actions/workflows/validation.yml)
   - [hxpdpd](https://github.com/scta-texts/hxpdpd/actions/workflows/validation.yml)
