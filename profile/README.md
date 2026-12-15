@@ -6,7 +6,7 @@ Total Repositories: 287
 Passing Repositories: 106
 Failing Repositories: 46
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 71
+Repositories With Recent Activity: 69
 Total Open Issues: 98
 Total Open Pull Requests: 58
 
@@ -32,6 +32,7 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
+  - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/issues): 3 open issues
@@ -41,7 +42,6 @@ Total Open Pull Requests: 58
   - [UD1xh4](https://github.com/scta-texts/UD1xh4/issues): 1 open issues
   - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
   - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
-  - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [lombardsententia](https://github.com/scta-texts/lombardsententia/issues): 8 open issues
   - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
   - [holcotcommentary](https://github.com/scta-texts/holcotcommentary/issues): 7 open issues
@@ -67,7 +67,9 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-13T15:35:33Z
+  - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-12-15T20:24:06Z
+  - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-12-14T20:21:33Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-14T16:57:31Z
   - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-12-12T19:21:30Z
   - [cy8th8](https://github.com/scta-texts/cy8th8): Last activity on 2026-12-11T12:36:05Z
   - [p9i7y5](https://github.com/scta-texts/p9i7y5): Last activity on 2026-12-11T02:06:10Z
@@ -96,7 +98,6 @@ Total Open Pull Requests: 58
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica): Last activity on 2026-12-02T12:34:08Z
   - [hicjds](https://github.com/scta-texts/hicjds): Last activity on 2026-12-02T12:05:53Z
   - [wo8uy7](https://github.com/scta-texts/wo8uy7): Last activity on 2026-11-30T23:43:31Z
-  - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-11-30T23:43:25Z
   - [pdt7y6](https://github.com/scta-texts/pdt7y6): Last activity on 2026-11-30T23:43:22Z
   - [olm8ij](https://github.com/scta-texts/olm8ij): Last activity on 2026-11-30T23:43:19Z
   - [ol96b1](https://github.com/scta-texts/ol96b1): Last activity on 2026-11-30T23:43:17Z
@@ -127,7 +128,6 @@ Total Open Pull Requests: 58
   - [Z4Yt34](https://github.com/scta-texts/Z4Yt34): Last activity on 2026-11-30T23:42:10Z
   - [Vn7Pel](https://github.com/scta-texts/Vn7Pel): Last activity on 2026-11-30T23:42:09Z
   - [HuYgTa](https://github.com/scta-texts/HuYgTa): Last activity on 2026-11-30T23:42:07Z
-  - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-11-30T23:42:04Z
   - [FrMS88](https://github.com/scta-texts/FrMS88): Last activity on 2026-11-30T23:42:01Z
   - [D78nca](https://github.com/scta-texts/D78nca): Last activity on 2026-11-30T23:41:59Z
   - [GHYaf3](https://github.com/scta-texts/GHYaf3): Last activity on 2026-11-30T17:02:19Z
@@ -136,8 +136,6 @@ Total Open Pull Requests: 58
   - [dds99a](https://github.com/scta-texts/dds99a): Last activity on 2026-11-21T23:14:21Z
   - [bptdom](https://github.com/scta-texts/bptdom): Last activity on 2026-11-19T11:20:10Z
   - [v78d89](https://github.com/scta-texts/v78d89): Last activity on 2026-11-19T10:29:35Z
-  - [mm30o9](https://github.com/scta-texts/mm30o9): Last activity on 2026-11-14T19:54:12Z
-  - [pondsc](https://github.com/scta-texts/pondsc): Last activity on 2026-11-14T18:34:31Z
 
 ### Failing Repositories
 
