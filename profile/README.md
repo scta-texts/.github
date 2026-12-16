@@ -32,8 +32,9 @@ Total Open Pull Requests: 58
 
 ### Repositories With Open Issues
 
-  - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
+  - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
+  - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/issues): 3 open issues
   - [dor5dc](https://github.com/scta-texts/dor5dc/issues): 2 open issues
@@ -41,7 +42,6 @@ Total Open Pull Requests: 58
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/issues): 1 open issues
   - [UD1xh4](https://github.com/scta-texts/UD1xh4/issues): 1 open issues
   - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
-  - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [lombardsententia](https://github.com/scta-texts/lombardsententia/issues): 8 open issues
   - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
   - [holcotcommentary](https://github.com/scta-texts/holcotcommentary/issues): 7 open issues
@@ -67,9 +67,10 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-15T23:51:58Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-15T21:18:11Z
   - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-12-15T20:24:06Z
   - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-12-14T20:21:33Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-14T16:57:31Z
   - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-12-12T19:21:30Z
   - [cy8th8](https://github.com/scta-texts/cy8th8): Last activity on 2026-12-11T12:36:05Z
   - [p9i7y5](https://github.com/scta-texts/p9i7y5): Last activity on 2026-12-11T02:06:10Z
@@ -85,7 +86,6 @@ Total Open Pull Requests: 58
   - [ddsdij](https://github.com/scta-texts/ddsdij): Last activity on 2026-12-10T17:17:51Z
   - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-10T13:23:55Z
   - [tgy5tz](https://github.com/scta-texts/tgy5tz): Last activity on 2026-12-10T01:05:53Z
-  - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-07T00:22:35Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
