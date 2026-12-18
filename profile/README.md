@@ -2,11 +2,11 @@
 
 ## Summary Report
 
-Total Repositories: 287
-Passing Repositories: 106
+Total Repositories: 289
+Passing Repositories: 108
 Failing Repositories: 46
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 69
+Repositories With Recent Activity: 71
 Total Open Issues: 98
 Total Open Pull Requests: 58
 
@@ -67,7 +67,9 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-16T13:15:54Z
+  - [fvrdac](https://github.com/scta-texts/fvrdac): Last activity on 2026-12-17T23:36:03Z
+  - [dbzsth](https://github.com/scta-texts/dbzsth): Last activity on 2026-12-17T23:35:37Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-17T08:07:56Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-15T23:51:58Z
   - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-12-15T20:24:06Z
   - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-12-14T20:21:33Z
