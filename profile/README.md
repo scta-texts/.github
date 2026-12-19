@@ -2,19 +2,19 @@
 
 ## Summary Report
 
-Total Repositories: 289
-Passing Repositories: 108
+Total Repositories: 290
+Passing Repositories: 109
 Failing Repositories: 46
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 71
-Total Open Issues: 98
-Total Open Pull Requests: 58
+Repositories With Recent Activity: 72
+Total Open Issues: 99
+Total Open Pull Requests: 62
 
 ### Repositories With Open Pull Requests
 
+  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary/pulls): 5 open pull requests
   - [cy8th8](https://github.com/scta-texts/cy8th8/pulls): 31 open pull requests
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/pulls): 2 open pull requests
-  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary/pulls): 1 open pull requests
   - [graciliscommentary](https://github.com/scta-texts/graciliscommentary/pulls): 1 open pull requests
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/pulls): 6 open pull requests
   - [v78d89](https://github.com/scta-texts/v78d89/pulls): 1 open pull requests
@@ -52,6 +52,7 @@ Total Open Pull Requests: 58
   - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
   - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/issues): 3 open issues
+  - [TAca84](https://github.com/scta-texts/TAca84/issues): 1 open issues
   - [szstco](https://github.com/scta-texts/szstco/issues): 1 open issues
   - [glossaordinariamarginalia](https://github.com/scta-texts/glossaordinariamarginalia/issues): 2 open issues
   - [jsjasx](https://github.com/scta-texts/jsjasx/issues): 1 open issues
@@ -67,9 +68,12 @@ Total Open Pull Requests: 58
 
 ### Repositories With Recent Activity
 
+  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-19T01:00:30Z
+  - [tstaed](https://github.com/scta-texts/tstaed): Last activity on 2026-12-18T17:58:36Z
+  - [wWpoi1](https://github.com/scta-texts/wWpoi1): Last activity on 2026-12-18T17:42:05Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-18T07:49:48Z
   - [fvrdac](https://github.com/scta-texts/fvrdac): Last activity on 2026-12-17T23:36:03Z
   - [dbzsth](https://github.com/scta-texts/dbzsth): Last activity on 2026-12-17T23:35:37Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-17T08:07:56Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-15T23:51:58Z
   - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-12-15T20:24:06Z
   - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-12-14T20:21:33Z
@@ -88,11 +92,9 @@ Total Open Pull Requests: 58
   - [ddsdij](https://github.com/scta-texts/ddsdij): Last activity on 2026-12-10T17:17:51Z
   - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-10T13:23:55Z
   - [tgy5tz](https://github.com/scta-texts/tgy5tz): Last activity on 2026-12-10T01:05:53Z
-  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-04T19:24:18Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
   - [szthvi](https://github.com/scta-texts/szthvi): Last activity on 2026-12-03T12:15:58Z
-  - [wWpoi1](https://github.com/scta-texts/wWpoi1): Last activity on 2026-12-03T11:37:18Z
   - [ja4mor](https://github.com/scta-texts/ja4mor): Last activity on 2026-12-03T00:37:44Z
   - [TAcCaj](https://github.com/scta-texts/TAcCaj): Last activity on 2026-12-03T00:37:42Z
   - [lca8s8](https://github.com/scta-texts/lca8s8): Last activity on 2026-12-02T15:17:56Z
@@ -190,13 +192,13 @@ Total Open Pull Requests: 58
 
 ### Repositories Without Workflows
 
+  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary)
   - [p9i7y5](https://github.com/scta-texts/p9i7y5)
   - [dor5dc](https://github.com/scta-texts/dor5dc)
   - [bcg6es](https://github.com/scta-texts/bcg6es)
   - [vnsSaS](https://github.com/scta-texts/vnsSaS)
   - [aQaa4a](https://github.com/scta-texts/aQaa4a)
   - [anselmmonologion](https://github.com/scta-texts/anselmmonologion)
-  - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary)
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica)
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica)
   - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary)
