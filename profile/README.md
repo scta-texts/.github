@@ -6,7 +6,7 @@ Total Repositories: 290
 Passing Repositories: 109
 Failing Repositories: 46
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 72
+Repositories With Recent Activity: 70
 Total Open Issues: 99
 Total Open Pull Requests: 62
 
@@ -68,10 +68,10 @@ Total Open Pull Requests: 62
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-19T07:32:54Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-19T01:00:30Z
   - [tstaed](https://github.com/scta-texts/tstaed): Last activity on 2026-12-18T17:58:36Z
   - [wWpoi1](https://github.com/scta-texts/wWpoi1): Last activity on 2026-12-18T17:42:05Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-18T07:49:48Z
   - [fvrdac](https://github.com/scta-texts/fvrdac): Last activity on 2026-12-17T23:36:03Z
   - [dbzsth](https://github.com/scta-texts/dbzsth): Last activity on 2026-12-17T23:35:37Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-15T23:51:58Z
@@ -138,8 +138,6 @@ Total Open Pull Requests: 62
   - [szduep](https://github.com/scta-texts/szduep): Last activity on 2026-11-30T16:42:20Z
   - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
   - [dds99a](https://github.com/scta-texts/dds99a): Last activity on 2026-11-21T23:14:21Z
-  - [bptdom](https://github.com/scta-texts/bptdom): Last activity on 2026-11-19T11:20:10Z
-  - [v78d89](https://github.com/scta-texts/v78d89): Last activity on 2026-11-19T10:29:35Z
 
 ### Failing Repositories
 
