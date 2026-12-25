@@ -3,10 +3,10 @@
 ## Summary Report
 
 Total Repositories: 292
-Passing Repositories: 111
-Failing Repositories: 46
+Passing Repositories: 113
+Failing Repositories: 44
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 71
+Repositories With Recent Activity: 94
 Total Open Issues: 99
 Total Open Pull Requests: 62
 
@@ -32,27 +32,29 @@ Total Open Pull Requests: 62
 
 ### Repositories With Open Issues
 
+  - [ran7ae](https://github.com/scta-texts/ran7ae/issues): 1 open issues
+  - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
+  - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
+  - [ho8ccf](https://github.com/scta-texts/ho8ccf/issues): 1 open issues
+  - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary/issues): 1 open issues
+  - [aquinasscriptum](https://github.com/scta-texts/aquinasscriptum/issues): 6 open issues
+  - [Z4Yt34](https://github.com/scta-texts/Z4Yt34/issues): 3 open issues
+  - [UD1xh4](https://github.com/scta-texts/UD1xh4/issues): 1 open issues
+  - [TAca84](https://github.com/scta-texts/TAca84/issues): 1 open issues
+  - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
+  - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
+  - [lpokij](https://github.com/scta-texts/lpokij/issues): 1 open issues
   - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
-  - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/issues): 3 open issues
   - [dor5dc](https://github.com/scta-texts/dor5dc/issues): 2 open issues
   - [bcg6es](https://github.com/scta-texts/bcg6es/issues): 6 open issues
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/issues): 1 open issues
-  - [UD1xh4](https://github.com/scta-texts/UD1xh4/issues): 1 open issues
   - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
   - [lombardsententia](https://github.com/scta-texts/lombardsententia/issues): 8 open issues
-  - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
   - [holcotcommentary](https://github.com/scta-texts/holcotcommentary/issues): 7 open issues
-  - [ho8ccf](https://github.com/scta-texts/ho8ccf/issues): 1 open issues
-  - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary/issues): 1 open issues
-  - [aquinasscriptum](https://github.com/scta-texts/aquinasscriptum/issues): 6 open issues
-  - [Z4Yt34](https://github.com/scta-texts/Z4Yt34/issues): 3 open issues
-  - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
-  - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
   - [bHY6yh](https://github.com/scta-texts/bHY6yh/issues): 3 open issues
-  - [TAca84](https://github.com/scta-texts/TAca84/issues): 1 open issues
   - [szstco](https://github.com/scta-texts/szstco/issues): 1 open issues
   - [glossaordinariamarginalia](https://github.com/scta-texts/glossaordinariamarginalia/issues): 2 open issues
   - [jsjasx](https://github.com/scta-texts/jsjasx/issues): 1 open issues
@@ -62,13 +64,62 @@ Total Open Pull Requests: 62
   - [cnag1q](https://github.com/scta-texts/cnag1q/issues): 1 open issues
   - [hispanussyncategoreumata](https://github.com/scta-texts/hispanussyncategoreumata/issues): 1 open issues
   - [hispanussummulaelogicales](https://github.com/scta-texts/hispanussummulaelogicales/issues): 1 open issues
-  - [lpokij](https://github.com/scta-texts/lpokij/issues): 1 open issues
-  - [ran7ae](https://github.com/scta-texts/ran7ae/issues): 1 open issues
   - [da-199](https://github.com/scta-texts/da-199/issues): 1 open issues
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-23T08:25:51Z
+  - [erf8hf](https://github.com/scta-texts/erf8hf): Last activity on 2026-12-24T13:38:57Z
+  - [vn58an](https://github.com/scta-texts/vn58an): Last activity on 2026-12-24T13:15:30Z
+  - [yyy8Uu](https://github.com/scta-texts/yyy8Uu): Last activity on 2026-12-24T13:15:29Z
+  - [szthvi](https://github.com/scta-texts/szthvi): Last activity on 2026-12-24T13:15:28Z
+  - [v23d83](https://github.com/scta-texts/v23d83): Last activity on 2026-12-24T13:15:28Z
+  - [qweqwe](https://github.com/scta-texts/qweqwe): Last activity on 2026-12-24T13:15:27Z
+  - [ran7ae](https://github.com/scta-texts/ran7ae): Last activity on 2026-12-24T13:15:27Z
+  - [rothwellcommentary](https://github.com/scta-texts/rothwellcommentary): Last activity on 2026-12-24T13:15:27Z
+  - [pondsc](https://github.com/scta-texts/pondsc): Last activity on 2026-12-24T13:15:25Z
+  - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-12-24T13:15:25Z
+  - [pqir89](https://github.com/scta-texts/pqir89): Last activity on 2026-12-24T13:15:25Z
+  - [mm30o9](https://github.com/scta-texts/mm30o9): Last activity on 2026-12-24T13:15:24Z
+  - [pc99ia](https://github.com/scta-texts/pc99ia): Last activity on 2026-12-24T13:15:24Z
+  - [kzz7yh](https://github.com/scta-texts/kzz7yh): Last activity on 2026-12-24T13:15:23Z
+  - [olm8ij](https://github.com/scta-texts/olm8ij): Last activity on 2026-12-24T13:15:23Z
+  - [khj78y](https://github.com/scta-texts/khj78y): Last activity on 2026-12-24T13:15:22Z
+  - [jsnvu6](https://github.com/scta-texts/jsnvu6): Last activity on 2026-12-24T13:15:21Z
+  - [jm12w4](https://github.com/scta-texts/jm12w4): Last activity on 2026-12-24T13:15:21Z
+  - [jdso8u](https://github.com/scta-texts/jdso8u): Last activity on 2026-12-24T13:15:21Z
+  - [jb2v19](https://github.com/scta-texts/jb2v19): Last activity on 2026-12-24T13:15:20Z
+  - [ho8ccf](https://github.com/scta-texts/ho8ccf): Last activity on 2026-12-24T13:15:19Z
+  - [jMqv4a](https://github.com/scta-texts/jMqv4a): Last activity on 2026-12-24T13:15:19Z
+  - [hiltalingencommentary](https://github.com/scta-texts/hiltalingencommentary): Last activity on 2026-12-24T13:15:19Z
+  - [hx2hx3](https://github.com/scta-texts/hx2hx3): Last activity on 2026-12-24T13:15:18Z
+  - [hicjds](https://github.com/scta-texts/hicjds): Last activity on 2026-12-24T13:15:17Z
+  - [gbs333](https://github.com/scta-texts/gbs333): Last activity on 2026-12-24T13:15:16Z
+  - [gU87nn](https://github.com/scta-texts/gU87nn): Last activity on 2026-12-24T13:15:16Z
+  - [dds99a](https://github.com/scta-texts/dds99a): Last activity on 2026-12-24T13:15:15Z
+  - [dds8ng](https://github.com/scta-texts/dds8ng): Last activity on 2026-12-24T13:15:14Z
+  - [ccc7yd](https://github.com/scta-texts/ccc7yd): Last activity on 2026-12-24T13:15:14Z
+  - [capsco](https://github.com/scta-texts/capsco): Last activity on 2026-12-24T13:15:13Z
+  - [bt67yj](https://github.com/scta-texts/bt67yj): Last activity on 2026-12-24T13:15:13Z
+  - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary): Last activity on 2026-12-24T13:15:12Z
+  - [at8va9](https://github.com/scta-texts/at8va9): Last activity on 2026-12-24T13:15:11Z
+  - [alalal](https://github.com/scta-texts/alalal): Last activity on 2026-12-24T13:15:11Z
+  - [aquinasscriptum](https://github.com/scta-texts/aquinasscriptum): Last activity on 2026-12-24T13:15:11Z
+  - [Vn7Pel](https://github.com/scta-texts/Vn7Pel): Last activity on 2026-12-24T13:15:09Z
+  - [WuV37d](https://github.com/scta-texts/WuV37d): Last activity on 2026-12-24T13:15:09Z
+  - [Z4Yt34](https://github.com/scta-texts/Z4Yt34): Last activity on 2026-12-24T13:15:09Z
+  - [UD1xh4](https://github.com/scta-texts/UD1xh4): Last activity on 2026-12-24T13:15:09Z
+  - [JM7jmZ](https://github.com/scta-texts/JM7jmZ): Last activity on 2026-12-24T13:15:07Z
+  - [JRPxXx](https://github.com/scta-texts/JRPxXx): Last activity on 2026-12-24T13:15:07Z
+  - [TAca84](https://github.com/scta-texts/TAca84): Last activity on 2026-12-24T13:15:07Z
+  - [J5LijF](https://github.com/scta-texts/J5LijF): Last activity on 2026-12-24T13:15:07Z
+  - [FrMS88](https://github.com/scta-texts/FrMS88): Last activity on 2026-12-24T13:15:05Z
+  - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-12-24T13:15:05Z
+  - [GHYaf3](https://github.com/scta-texts/GHYaf3): Last activity on 2026-12-24T13:15:05Z
+  - [HuYgTa](https://github.com/scta-texts/HuYgTa): Last activity on 2026-12-24T13:15:05Z
+  - [oooo3o](https://github.com/scta-texts/oooo3o): Last activity on 2026-12-24T13:14:50Z
+  - [ja88rh](https://github.com/scta-texts/ja88rh): Last activity on 2026-12-24T13:14:48Z
+  - [lpokij](https://github.com/scta-texts/lpokij): Last activity on 2026-12-24T13:14:46Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-24T08:23:44Z
   - [advoig](https://github.com/scta-texts/advoig): Last activity on 2026-12-20T14:31:46Z
   - [advdiu](https://github.com/scta-texts/advdiu): Last activity on 2026-12-20T14:29:11Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-19T01:00:30Z
@@ -77,66 +128,38 @@ Total Open Pull Requests: 62
   - [fvrdac](https://github.com/scta-texts/fvrdac): Last activity on 2026-12-17T23:36:03Z
   - [dbzsth](https://github.com/scta-texts/dbzsth): Last activity on 2026-12-17T23:35:37Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-15T23:51:58Z
-  - [Gi9qrR](https://github.com/scta-texts/Gi9qrR): Last activity on 2026-12-15T20:24:06Z
-  - [qrdBas](https://github.com/scta-texts/qrdBas): Last activity on 2026-12-14T20:21:33Z
   - [dcn2br](https://github.com/scta-texts/dcn2br): Last activity on 2026-12-12T19:21:30Z
   - [cy8th8](https://github.com/scta-texts/cy8th8): Last activity on 2026-12-11T12:36:05Z
   - [p9i7y5](https://github.com/scta-texts/p9i7y5): Last activity on 2026-12-11T02:06:10Z
   - [dor5dc](https://github.com/scta-texts/dor5dc): Last activity on 2026-12-11T02:02:30Z
   - [bcg6es](https://github.com/scta-texts/bcg6es): Last activity on 2026-12-11T01:47:30Z
   - [grvnZZ](https://github.com/scta-texts/grvnZZ): Last activity on 2026-12-11T01:40:17Z
-  - [yyy8Uu](https://github.com/scta-texts/yyy8Uu): Last activity on 2026-12-11T01:37:31Z
   - [vnsSaS](https://github.com/scta-texts/vnsSaS): Last activity on 2026-12-11T00:54:40Z
   - [holcotwisdom](https://github.com/scta-texts/holcotwisdom): Last activity on 2026-12-11T00:54:17Z
   - [aQaa4a](https://github.com/scta-texts/aQaa4a): Last activity on 2026-12-10T23:31:01Z
   - [anselmmonologion](https://github.com/scta-texts/anselmmonologion): Last activity on 2026-12-10T23:30:37Z
-  - [UD1xh4](https://github.com/scta-texts/UD1xh4): Last activity on 2026-12-10T23:30:15Z
   - [ddsdij](https://github.com/scta-texts/ddsdij): Last activity on 2026-12-10T17:17:51Z
   - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-10T13:23:55Z
   - [tgy5tz](https://github.com/scta-texts/tgy5tz): Last activity on 2026-12-10T01:05:53Z
   - [augustineretractionum](https://github.com/scta-texts/augustineretractionum): Last activity on 2026-12-04T01:27:40Z
   - [tavaz1](https://github.com/scta-texts/tavaz1): Last activity on 2026-12-03T12:36:32Z
-  - [szthvi](https://github.com/scta-texts/szthvi): Last activity on 2026-12-03T12:15:58Z
   - [ja4mor](https://github.com/scta-texts/ja4mor): Last activity on 2026-12-03T00:37:44Z
   - [TAcCaj](https://github.com/scta-texts/TAcCaj): Last activity on 2026-12-03T00:37:42Z
   - [lca8s8](https://github.com/scta-texts/lca8s8): Last activity on 2026-12-02T15:17:56Z
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica): Last activity on 2026-12-02T12:36:37Z
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica): Last activity on 2026-12-02T12:34:08Z
-  - [hicjds](https://github.com/scta-texts/hicjds): Last activity on 2026-12-02T12:05:53Z
   - [wo8uy7](https://github.com/scta-texts/wo8uy7): Last activity on 2026-11-30T23:43:31Z
   - [pdt7y6](https://github.com/scta-texts/pdt7y6): Last activity on 2026-11-30T23:43:22Z
-  - [olm8ij](https://github.com/scta-texts/olm8ij): Last activity on 2026-11-30T23:43:19Z
   - [ol96b1](https://github.com/scta-texts/ol96b1): Last activity on 2026-11-30T23:43:17Z
   - [lombardsententia](https://github.com/scta-texts/lombardsententia): Last activity on 2026-11-30T23:43:14Z
-  - [kzz7yh](https://github.com/scta-texts/kzz7yh): Last activity on 2026-11-30T23:43:12Z
-  - [jsnvu6](https://github.com/scta-texts/jsnvu6): Last activity on 2026-11-30T23:43:08Z
   - [jm3cbb](https://github.com/scta-texts/jm3cbb): Last activity on 2026-11-30T23:43:06Z
-  - [jm12w4](https://github.com/scta-texts/jm12w4): Last activity on 2026-11-30T23:43:04Z
-  - [jdso8u](https://github.com/scta-texts/jdso8u): Last activity on 2026-11-30T23:43:03Z
-  - [jb2v19](https://github.com/scta-texts/jb2v19): Last activity on 2026-11-30T23:43:00Z
   - [jacs34](https://github.com/scta-texts/jacs34): Last activity on 2026-11-30T23:42:57Z
-  - [hx2hx3](https://github.com/scta-texts/hx2hx3): Last activity on 2026-11-30T23:42:54Z
   - [holcotcommentary](https://github.com/scta-texts/holcotcommentary): Last activity on 2026-11-30T23:42:51Z
-  - [ho8ccf](https://github.com/scta-texts/ho8ccf): Last activity on 2026-11-30T23:42:48Z
-  - [hiltalingencommentary](https://github.com/scta-texts/hiltalingencommentary): Last activity on 2026-11-30T23:42:45Z
   - [gsX5tY](https://github.com/scta-texts/gsX5tY): Last activity on 2026-11-30T23:42:44Z
   - [graciliscommentary](https://github.com/scta-texts/graciliscommentary): Last activity on 2026-11-30T23:42:40Z
-  - [gbs333](https://github.com/scta-texts/gbs333): Last activity on 2026-11-30T23:42:37Z
   - [ddsliv](https://github.com/scta-texts/ddsliv): Last activity on 2026-11-30T23:42:35Z
-  - [dds8ng](https://github.com/scta-texts/dds8ng): Last activity on 2026-11-30T23:42:34Z
   - [cv8jk9](https://github.com/scta-texts/cv8jk9): Last activity on 2026-11-30T23:42:32Z
-  - [capsco](https://github.com/scta-texts/capsco): Last activity on 2026-11-30T23:42:29Z
-  - [bt67yj](https://github.com/scta-texts/bt67yj): Last activity on 2026-11-30T23:42:27Z
-  - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary): Last activity on 2026-11-30T23:42:25Z
-  - [at8va9](https://github.com/scta-texts/at8va9): Last activity on 2026-11-30T23:42:21Z
-  - [aquinasscriptum](https://github.com/scta-texts/aquinasscriptum): Last activity on 2026-11-30T23:42:17Z
-  - [alalal](https://github.com/scta-texts/alalal): Last activity on 2026-11-30T23:42:14Z
-  - [Z4Yt34](https://github.com/scta-texts/Z4Yt34): Last activity on 2026-11-30T23:42:10Z
-  - [Vn7Pel](https://github.com/scta-texts/Vn7Pel): Last activity on 2026-11-30T23:42:09Z
-  - [HuYgTa](https://github.com/scta-texts/HuYgTa): Last activity on 2026-11-30T23:42:07Z
-  - [FrMS88](https://github.com/scta-texts/FrMS88): Last activity on 2026-11-30T23:42:01Z
   - [D78nca](https://github.com/scta-texts/D78nca): Last activity on 2026-11-30T23:41:59Z
-  - [GHYaf3](https://github.com/scta-texts/GHYaf3): Last activity on 2026-11-30T17:02:19Z
   - [szduep](https://github.com/scta-texts/szduep): Last activity on 2026-11-30T16:42:20Z
   - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
 
@@ -144,7 +167,6 @@ Total Open Pull Requests: 62
 
   - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
-  - [FrMS88](https://github.com/scta-texts/FrMS88/actions/workflows/validation.yml)
   - [a9cj9a](https://github.com/scta-texts/a9cj9a/actions/workflows/validation.yml)
   - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/actions/workflows/validation.yml)
   - [plaoulreportatioA](https://github.com/scta-texts/plaoulreportatioA/actions/workflows/validation.yml)
@@ -181,7 +203,6 @@ Total Open Pull Requests: 62
   - [bgy6gt](https://github.com/scta-texts/bgy6gt/actions/workflows/validation.yml)
   - [paqqap](https://github.com/scta-texts/paqqap/actions/workflows/validation.yml)
   - [tRi8UT](https://github.com/scta-texts/tRi8UT/actions/workflows/validation.yml)
-  - [gU87nn](https://github.com/scta-texts/gU87nn/actions/workflows/validation.yml)
   - [mnbzzz](https://github.com/scta-texts/mnbzzz/actions/workflows/validation.yml)
   - [rdr6a6](https://github.com/scta-texts/rdr6a6/actions/workflows/validation.yml)
   - [guqs8x](https://github.com/scta-texts/guqs8x/actions/workflows/validation.yml)
@@ -191,6 +212,15 @@ Total Open Pull Requests: 62
 
 ### Repositories Without Workflows
 
+  - [v23d83](https://github.com/scta-texts/v23d83)
+  - [ran7ae](https://github.com/scta-texts/ran7ae)
+  - [rothwellcommentary](https://github.com/scta-texts/rothwellcommentary)
+  - [pqir89](https://github.com/scta-texts/pqir89)
+  - [pc99ia](https://github.com/scta-texts/pc99ia)
+  - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary)
+  - [JRPxXx](https://github.com/scta-texts/JRPxXx)
+  - [J5LijF](https://github.com/scta-texts/J5LijF)
+  - [lpokij](https://github.com/scta-texts/lpokij)
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary)
   - [p9i7y5](https://github.com/scta-texts/p9i7y5)
   - [dor5dc](https://github.com/scta-texts/dor5dc)
@@ -200,9 +230,7 @@ Total Open Pull Requests: 62
   - [anselmmonologion](https://github.com/scta-texts/anselmmonologion)
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica)
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica)
-  - [bonaventurecommentary](https://github.com/scta-texts/bonaventurecommentary)
   - [Cnyt3a](https://github.com/scta-texts/Cnyt3a)
-  - [JRPxXx](https://github.com/scta-texts/JRPxXx)
   - [dionysiusangelica](https://github.com/scta-texts/dionysiusangelica)
   - [manipulusflorum](https://github.com/scta-texts/manipulusflorum)
   - [beq3sc](https://github.com/scta-texts/beq3sc)
@@ -211,7 +239,6 @@ Total Open Pull Requests: 62
   - [da-3](https://github.com/scta-texts/da-3)
   - [picoapologia](https://github.com/scta-texts/picoapologia)
   - [z88d99](https://github.com/scta-texts/z88d99)
-  - [rothwellcommentary](https://github.com/scta-texts/rothwellcommentary)
   - [wodehamordinatio](https://github.com/scta-texts/wodehamordinatio)
   - [wodehamabbreviatio](https://github.com/scta-texts/wodehamabbreviatio)
   - [da-31](https://github.com/scta-texts/da-31)
@@ -224,11 +251,8 @@ Total Open Pull Requests: 62
   - [ASer31](https://github.com/scta-texts/ASer31)
   - [P8h6b5](https://github.com/scta-texts/P8h6b5)
   - [UUyf3f](https://github.com/scta-texts/UUyf3f)
-  - [pqir89](https://github.com/scta-texts/pqir89)
   - [aristotledeanima](https://github.com/scta-texts/aristotledeanima)
   - [candiasentcommentary](https://github.com/scta-texts/candiasentcommentary)
-  - [v23d83](https://github.com/scta-texts/v23d83)
-  - [pc99ia](https://github.com/scta-texts/pc99ia)
   - [n6MsPi](https://github.com/scta-texts/n6MsPi)
   - [juht5y](https://github.com/scta-texts/juht5y)
   - [hby3dh](https://github.com/scta-texts/hby3dh)
@@ -268,14 +292,11 @@ Total Open Pull Requests: 62
   - [Huy7yz](https://github.com/scta-texts/Huy7yz)
   - [aqzw3s](https://github.com/scta-texts/aqzw3s)
   - [mnh3nj](https://github.com/scta-texts/mnh3nj)
-  - [lpokij](https://github.com/scta-texts/lpokij)
-  - [J5LijF](https://github.com/scta-texts/J5LijF)
   - [da-28](https://github.com/scta-texts/da-28)
   - [vaurouilloncommentary](https://github.com/scta-texts/vaurouilloncommentary)
   - [antoniusandreametaphysica](https://github.com/scta-texts/antoniusandreametaphysica)
   - [romanusmeta](https://github.com/scta-texts/romanusmeta)
   - [vnad2h](https://github.com/scta-texts/vnad2h)
-  - [ran7ae](https://github.com/scta-texts/ran7ae)
   - [da-65](https://github.com/scta-texts/da-65)
   - [halescommentary](https://github.com/scta-texts/halescommentary)
   - [da-242](https://github.com/scta-texts/da-242)
