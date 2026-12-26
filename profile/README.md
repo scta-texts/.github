@@ -32,6 +32,7 @@ Total Open Pull Requests: 62
 
 ### Repositories With Open Issues
 
+  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [ran7ae](https://github.com/scta-texts/ran7ae/issues): 1 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
@@ -44,7 +45,6 @@ Total Open Pull Requests: 62
   - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
   - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
   - [lpokij](https://github.com/scta-texts/lpokij/issues): 1 open issues
-  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [cy8th8](https://github.com/scta-texts/cy8th8/issues): 2 open issues
   - [p9i7y5](https://github.com/scta-texts/p9i7y5/issues): 3 open issues
@@ -68,6 +68,7 @@ Total Open Pull Requests: 62
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-25T08:39:22Z
   - [erf8hf](https://github.com/scta-texts/erf8hf): Last activity on 2026-12-24T13:38:57Z
   - [vn58an](https://github.com/scta-texts/vn58an): Last activity on 2026-12-24T13:15:30Z
   - [yyy8Uu](https://github.com/scta-texts/yyy8Uu): Last activity on 2026-12-24T13:15:29Z
@@ -119,7 +120,6 @@ Total Open Pull Requests: 62
   - [oooo3o](https://github.com/scta-texts/oooo3o): Last activity on 2026-12-24T13:14:50Z
   - [ja88rh](https://github.com/scta-texts/ja88rh): Last activity on 2026-12-24T13:14:48Z
   - [lpokij](https://github.com/scta-texts/lpokij): Last activity on 2026-12-24T13:14:46Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-24T08:23:44Z
   - [advoig](https://github.com/scta-texts/advoig): Last activity on 2026-12-20T14:31:46Z
   - [advdiu](https://github.com/scta-texts/advdiu): Last activity on 2026-12-20T14:29:11Z
   - [plaoulcommentary](https://github.com/scta-texts/plaoulcommentary): Last activity on 2026-12-19T01:00:30Z
