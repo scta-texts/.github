@@ -6,7 +6,7 @@ Total Repositories: 293
 Passing Repositories: 114
 Failing Repositories: 44
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 98
+Repositories With Recent Activity: 97
 Total Open Issues: 99
 Total Open Pull Requests: 62
 
@@ -32,13 +32,13 @@ Total Open Pull Requests: 62
 
 ### Repositories With Open Issues
 
+  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [summahalensis](https://github.com/scta-texts/summahalensis/issues): 1 open issues
   - [aw98wa](https://github.com/scta-texts/aw98wa/issues): 6 open issues
   - [GHYaf3](https://github.com/scta-texts/GHYaf3/issues): 1 open issues
   - [plaoulreportatio](https://github.com/scta-texts/plaoulreportatio/issues): 1 open issues
   - [HuYgTa](https://github.com/scta-texts/HuYgTa/issues): 1 open issues
   - [UD1xh4](https://github.com/scta-texts/UD1xh4/issues): 1 open issues
-  - [.github](https://github.com/scta-texts/.github/issues): 19 open issues
   - [ran7ae](https://github.com/scta-texts/ran7ae/issues): 1 open issues
   - [qrdBas](https://github.com/scta-texts/qrdBas/issues): 1 open issues
   - [kzz7yh](https://github.com/scta-texts/kzz7yh/issues): 6 open issues
@@ -68,6 +68,7 @@ Total Open Pull Requests: 62
 
 ### Repositories With Recent Activity
 
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-27T08:17:02Z
   - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-26T22:04:37Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-26T22:04:09Z
   - [wodehamlectura](https://github.com/scta-texts/wodehamlectura): Last activity on 2026-12-26T22:03:43Z
@@ -81,7 +82,6 @@ Total Open Pull Requests: 62
   - [HuYgTa](https://github.com/scta-texts/HuYgTa): Last activity on 2026-12-26T15:47:07Z
   - [UD1xh4](https://github.com/scta-texts/UD1xh4): Last activity on 2026-12-26T15:42:35Z
   - [mdiqss](https://github.com/scta-texts/mdiqss): Last activity on 2026-12-26T14:39:42Z
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-26T08:15:34Z
   - [erf8hf](https://github.com/scta-texts/erf8hf): Last activity on 2026-12-24T13:38:57Z
   - [vn58an](https://github.com/scta-texts/vn58an): Last activity on 2026-12-24T13:15:30Z
   - [yyy8Uu](https://github.com/scta-texts/yyy8Uu): Last activity on 2026-12-24T13:15:29Z
@@ -165,12 +165,11 @@ Total Open Pull Requests: 62
   - [cv8jk9](https://github.com/scta-texts/cv8jk9): Last activity on 2026-11-30T23:42:32Z
   - [D78nca](https://github.com/scta-texts/D78nca): Last activity on 2026-11-30T23:41:59Z
   - [szduep](https://github.com/scta-texts/szduep): Last activity on 2026-11-30T16:42:20Z
-  - [bHY6yh](https://github.com/scta-texts/bHY6yh): Last activity on 2026-11-27T15:53:31Z
 
 ### Failing Repositories
 
-  - [GHYaf3](https://github.com/scta-texts/GHYaf3/actions/workflows/validation.yml)
   - [.github](https://github.com/scta-texts/.github/actions/workflows/validation.yml)
+  - [GHYaf3](https://github.com/scta-texts/GHYaf3/actions/workflows/validation.yml)
   - [grvnZZ](https://github.com/scta-texts/grvnZZ/actions/workflows/validation.yml)
   - [bible](https://github.com/scta-texts/bible/actions/workflows/validation.yml)
   - [a9cj9a](https://github.com/scta-texts/a9cj9a/actions/workflows/validation.yml)
