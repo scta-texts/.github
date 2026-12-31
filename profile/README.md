@@ -6,7 +6,7 @@ Total Repositories: 293
 Passing Repositories: 114
 Failing Repositories: 44
 Repositories Without Workflows: 135
-Repositories With Recent Activity: 97
+Repositories With Recent Activity: 85
 Total Open Issues: 99
 Total Open Pull Requests: 62
 
@@ -68,7 +68,7 @@ Total Open Pull Requests: 62
 
 ### Repositories With Recent Activity
 
-  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-29T09:10:09Z
+  - [.github](https://github.com/scta-texts/.github): Last activity on 2026-12-30T09:06:01Z
   - [summahalensis](https://github.com/scta-texts/summahalensis): Last activity on 2026-12-26T22:04:37Z
   - [aw98wa](https://github.com/scta-texts/aw98wa): Last activity on 2026-12-26T22:04:09Z
   - [wodehamlectura](https://github.com/scta-texts/wodehamlectura): Last activity on 2026-12-26T22:03:43Z
@@ -153,18 +153,6 @@ Total Open Pull Requests: 62
   - [lca8s8](https://github.com/scta-texts/lca8s8): Last activity on 2026-12-02T15:17:56Z
   - [dionysiusecclesiastica](https://github.com/scta-texts/dionysiusecclesiastica): Last activity on 2026-12-02T12:36:37Z
   - [hispanusecclesiastica](https://github.com/scta-texts/hispanusecclesiastica): Last activity on 2026-12-02T12:34:08Z
-  - [wo8uy7](https://github.com/scta-texts/wo8uy7): Last activity on 2026-11-30T23:43:31Z
-  - [pdt7y6](https://github.com/scta-texts/pdt7y6): Last activity on 2026-11-30T23:43:22Z
-  - [ol96b1](https://github.com/scta-texts/ol96b1): Last activity on 2026-11-30T23:43:17Z
-  - [lombardsententia](https://github.com/scta-texts/lombardsententia): Last activity on 2026-11-30T23:43:14Z
-  - [jm3cbb](https://github.com/scta-texts/jm3cbb): Last activity on 2026-11-30T23:43:06Z
-  - [jacs34](https://github.com/scta-texts/jacs34): Last activity on 2026-11-30T23:42:57Z
-  - [holcotcommentary](https://github.com/scta-texts/holcotcommentary): Last activity on 2026-11-30T23:42:51Z
-  - [gsX5tY](https://github.com/scta-texts/gsX5tY): Last activity on 2026-11-30T23:42:44Z
-  - [ddsliv](https://github.com/scta-texts/ddsliv): Last activity on 2026-11-30T23:42:35Z
-  - [cv8jk9](https://github.com/scta-texts/cv8jk9): Last activity on 2026-11-30T23:42:32Z
-  - [D78nca](https://github.com/scta-texts/D78nca): Last activity on 2026-11-30T23:41:59Z
-  - [szduep](https://github.com/scta-texts/szduep): Last activity on 2026-11-30T16:42:20Z
 
 ### Failing Repositories
 
